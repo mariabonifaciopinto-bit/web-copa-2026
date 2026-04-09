@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coreia na Copa 2026 - Além do Horizonte</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .header-copa {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=2000') no-repeat center center;
+            background-size: cover;
+            padding: 100px 0;
+            color: white;
+            text-align: center;
+        }
+        .card-jogo {
+            border-left: 5px solid #0047a0; /* Azul da bandeira */
+            transition: 0.3s;
+        }
+        .card-jogo:hover {
+            transform: scale(1.02);
+        }
+        .estadio-img {
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <nav  class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">COREIA <span class="text-danger">SUL</span></a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuCopa">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+    
+            <div class="collapse navbar-collapse" id="menuCopa">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index (1).html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cultura (3).html">Cultura</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="copa (4).html">Copa do Mundo</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+                
+                
+                    
+                
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="header-copa">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Copa do Mundo FIFA 2026</h1>
+            <p class="lead">Acompanhe a jornada dos Guerreiros de Taeguk na América do Norte.</p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row mb-5 justify-content-center">
+            <div class="col-md-10 text-center bg-white p-4 rounded shadow-sm border-top border-danger border-5">
+                <h3 class="text-primary mb-3">Rumo a 2026 com IA</h3>
+                
+                <p id="textoNarração" class="lead px-3">
+                    "Bem-vindos ao futuro do futebol. Em 2026, os Guerreiros de Taeguk cruzam o oceano para enfrentar os maiores desafios do mundo nos gramados do México, Estados Unidos e Canadá. Mais do que um time, a Coreia do Sul leva sua cultura vibrante, sua tecnologia de ponta e a força de uma torcida apaixonada. Explore nossa jornada!"
+                </p>
+    
+                <button onclick="ouvirNarração()" class="btn btn-lg btn-danger rounded-pill shadow-sm mt-2">
+                    🔊 Ouvir Narração (Voz IA)
+                </button>
+            </div>
+        </div>
+        <div class="row mb-5 text-center">
+            <div class="col-md-4">
+                <div class="p-3 bg-white shadow-sm rounded">
+                    <h5>Abertura</h5>
+                    <p class="fw-bold text-danger">11 de Junho de 2026</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 bg-white shadow-sm rounded">
+                    <h5>Sedes</h5>
+                    <p class="fw-bold text-primary">EUA, México e Canadá</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-3 bg-white shadow-sm rounded">
+                    <h5>Grupo da Coreia</h5>
+                    <p class="fw-bold">Grupo A</p>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="mb-4">Calendário da Fase de Grupos</h2>
+        
+        <div class="card card-jogo mb-4 shadow-sm">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-2 text-center">
+                        <span class="badge bg-dark">11 JUN</span><br>
+                        <small>23:00 (Brasília)</small>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>Coreia do Sul vs. Repescagem</h4>
+                        <p class="mb-0 text-muted">Estádio de Guadalajara (Akron), México</p>
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=200" class="rounded" alt="Futebol">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card card-jogo mb-4 shadow-sm">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-2 text-center">
+                        <span class="badge bg-dark">18 JUN</span><br>
+                        <small>22:00 (Brasília)</small>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>México vs. Coreia do Sul</h4>
+                        <p class="mb-0 text-muted">Estádio de Guadalajara (Akron), México</p>
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <span class="text-danger fw-bold">GRANDE JOGO!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card card-jogo mb-5 shadow-sm">
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <div class="col-md-2 text-center">
+                        <span class="badge bg-dark">24 JUN</span><br>
+                        <small>22:00 (Brasília)</small>
+                    </div>
+                    <div class="col-md-6">
+                        <h4>África do Sul vs. Coreia do Sul</h4>
+                        <p class="mb-0 text-muted">Estádio de Monterrey (BBVA), México</p>
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <small class="text-muted">Última rodada</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5 pt-4">
+            <div class="col-lg-6">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?q=80&w=800" class="img-fluid rounded shadow" alt="Hotel de Luxo">
+            </div>
+            <div class="col-lg-6">
+                <h2 class="text-primary mt-3">Hospedagem e Base</h2>
+                <p>A seleção sul-coreana concentrará sua base no *México* durante a fase de grupos, aproveitando a proximidade entre Guadalajara e Monterrey. Estão previstos centros de treinamento de alta tecnologia para manter o nível físico dos atletas sob o calor mexicano.</p>
+                <ul>
+                    <li><strong>Cidade-Base:</strong> Guadalajara</li>
+                    <li><strong>Destaque:</strong> Son Heung-min lidera a equipe.</li>
+                    <li><strong>Foco:</strong> Adaptação rápida à altitude.</li>
+                </ul>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <p>&copy; 2026 Projeto Coreia do Sul - Rumo ao Hexa</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        function ouvirNarração() {
+            // Cancela qualquer fala anterior para não bugar
+            window.speechSynthesis.cancel();
+
+            // Pega o texto do ID que a gente criou lá em cima
+            const texto = document.getElementById('textoNarração').innerText;
+            const fala = new SpeechSynthesisUtterance(texto);
+            
+            fala.lang = 'pt-BR'; // Idioma
+            fala.rate = 1.1;     // Velocidade
+            
+            window.speechSynthesis.speak(fala);
+        }
+    </script>
+
+</body>
+</html>
